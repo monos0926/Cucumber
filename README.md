@@ -1,4 +1,4 @@
-# workshop
+# Wrapping
 
 本リポジトリはオライリー・ジャパン発行書籍『[作って動かす ALife](https://www.oreilly.co.jp/books/9784873118475/)』のサポートサイトです。
 
