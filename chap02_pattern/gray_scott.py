@@ -50,4 +50,4 @@ while visualizer:  # visualizerはウィンドウが閉じられるとFalseを�
         u += dt * dudt
         v += dt * dvdt
     # 表示をアップデート。uは0-1なので、255階調に変換する。
-    visualizer.update(u*256)
+    visualizer.update(u)
